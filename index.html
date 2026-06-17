@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daud Asim — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket"&lt;</span>Portfolio<span class="logo-bracket"&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About Me</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="dot"></span> Open to opportunities
+      </p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Daud Asim</span>
+      </h1>
+      <h2 class="hero-subtitle">
+        Grade 10 Student &amp; <span class="typewriter" id="typewriter"></span>
+      </h2>
+      <p class="hero-desc">
+        I build cool things with code, design interfaces that feel right,
+        and love turning ideas into real digital experiences — one project at a time.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fas fa-paper-plane"></i> Say Hello
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-icon" aria-label="GitHub" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="Twitter" title="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <span class="avatar-emoji"></span>
+        </div>
+        <div class="orbit orbit-1">
+          <div class="orbit-dot"><i class="fab fa-html5"></i></div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot"><i class="fab fa-python"></i></div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="orbit-dot"><i class="fab fa-js"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card-wrap">
+          <div class="about-img-card">
+            <div class="about-img-placeholder">
+              <span>DA</span>
+            </div>
+            <div class="about-status">
+              <span class="status-dot"></span>
+              <span>Available for projects</span>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Years Coding</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a passionate 15-year-old developer and designer based in the city,
+            currently in Grade 10 at Roots International Schools and Colleges.
+          </p>
+          <p>
+            My journey into tech started when I was 13 — I wanted to build my own game,
+            and that curiosity snowballed into web development, UI design, and Python scripting.
+            I love the creative challenge of turning a blank page into something real and useful.
+          </p>
+          <p>
+            Outside of coding, you'll find me sketching interface mockups, playing football,
+            or mentoring younger students at my school's coding club.
+          </p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-graduation-cap"></i> Grade 10</span>
+            <span class="tag"><i class="fas fa-map-marker-alt"></i> Islamabad, Pakistan</span>
+            <span class="tag"><i class="fas fa-chess"></i> Football Player</span>
+            <span class="tag"><i class="fas fa-paint-brush"></i> UI Enthusiast</span>
+          </div>
+          <a href="#" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-categories">
+
+        <div class="skill-category">
+          <h3 class="category-label"><i class="fas fa-code"></i> Languages</h3>
+          <div class="skill-cards">
+            <div class="skill-card" data-level="85">
+              <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+              <span class="skill-name">HTML5</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:85%"></div></div>
+            </div>
+            <div class="skill-card" data-level="78">
+              <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+              <span class="skill-name">CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:78%"></div></div>
+            </div>
+            <div class="skill-card" data-level="70">
+              <div class="skill-icon js"><i class="fab fa-js"></i></div>
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:70%"></div></div>
+            </div>
+            <div class="skill-card" data-level="72">
+              <div class="skill-icon py"><i class="fab fa-python"></i></div>
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:72%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="category-label"><i class="fas fa-tools"></i> Tools & Frameworks</h3>
+          <div class="skill-cards">
+            <div class="skill-card" data-level="65">
+              <div class="skill-icon react"><i class="fab fa-react"></i></div>
+              <span class="skill-name">React</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:65%"></div></div>
+            </div>
+            <div class="skill-card" data-level="80">
+              <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+              <span class="skill-name">Git</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:80%"></div></div>
+            </div>
+            <div class="skill-card" data-level="60">
+              <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:60%"></div></div>
+            </div>
+            <div class="skill-card" data-level="55">
+              <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+              <span class="skill-name">Node.js</span>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:55%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="category-label"><i class="fas fa-lightbulb"></i> Soft Skills</h3>
+          <div class="soft-skills">
+            <div class="soft-pill"><i class="fas fa-users"></i> Teamwork</div>
+            <div class="soft-pill"><i class="fas fa-clock"></i> Time Management</div>
+            <div class="soft-pill"><i class="fas fa-comments"></i> Communication</div>
+            <div class="soft-pill"><i class="fas fa-puzzle-piece"></i> Problem Solving</div>
+            <div class="soft-pill"><i class="fas fa-sync-alt"></i> Adaptability</div>
+            <div class="soft-pill"><i class="fas fa-search"></i> Research</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card" data-category="web">
+          <div class="project-img" style="--clr1:#7B2FFF;--clr2:#00E5FF">
+            <i class="fas fa-globe project-big-icon"></i>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge web">Web</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Weather Dashboard</h3>
+            <p class="project-desc">A real-time weather app using the OpenWeatherMap API. Features 7-day forecasts, animated weather icons, and dark/light mode toggle.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-category="web">
+          <div class="project-img" style="--clr1:#FF2D78;--clr2:#FF8C42">
+            <i class="fas fa-shopping-cart project-big-icon"></i>
+            <span class="featured-badge"><i class="fas fa-star"></i> Featured</span>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge web">Web</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">Student Store App</h3>
+            <p class="project-desc">A full e-commerce prototype built for a school project. Includes cart management, product filtering, local storage persistence, and a checkout flow.</p>
+            <div class="project-tech">
+              <span>React</span><span>CSS</span><span>LocalStorage</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="python">
+          <div class="project-img" style="--clr1:#1DA462;--clr2:#00E5FF">
+            <i class="fas fa-robot project-big-icon"></i>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge python">Python</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Study Bot</h3>
+            <p class="project-desc">A Python chatbot that quizzes you on flashcard decks you create. Uses spaced repetition logic to prioritize cards you struggle with most.</p>
+            <div class="project-tech">
+              <span>Python</span><span>JSON</span><span>CLI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="design">
+          <div class="project-img" style="--clr1:#7B2FFF;--clr2:#FF2D78">
+            <i class="fas fa-mobile-alt project-big-icon"></i>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="Figma Prototype"><i class="fab fa-figma"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge design">Design</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">School App UI</h3>
+            <p class="project-desc">A Figma UI concept for a student schedule and homework tracking mobile app. Designed with accessibility and clean navigation in mind.</p>
+            <div class="project-tech">
+              <span>Figma</span><span>UI/UX</span><span>Prototyping</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="python">
+          <div class="project-img" style="--clr1:#FF8C42;--clr2:#FFD700">
+            <i class="fas fa-chart-line project-big-icon"></i>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge python">Python</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Grade Tracker</h3>
+            <p class="project-desc">A Python script that reads your grades from a CSV and outputs beautiful terminal charts with subject breakdowns and GPA calculation.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Matplotlib</span><span>CSV</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-img" style="--clr1:#00C6FF;--clr2:#0072FF">
+            <i class="fas fa-gamepad project-big-icon"></i>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="Play"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-badge web">Web</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">Memory Card Game</h3>
+            <p class="project-desc">A browser-based memory matching game with difficulty levels, a flip animation built in CSS, and a high-score leaderboard using LocalStorage.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p class="contact-intro">
+            Got a project idea, want to collaborate on something, or just want to say hi?
+            My inbox is always open — I'll get back to you quickly!
+          </p>
+          <div class="contact-details">
+            <a href="mailto:alex@example.com" class="contact-item">
+              <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">daudasim@gmail.com</span>
+              </div>
+            </a>
+            <a href="#" class="contact-item">
+              <div class="contact-icon-wrap"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/daudasim</span>
+              </div>
+            </a>
+            <a href="#" class="contact-item">
+              <div class="contact-icon-wrap"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/daudasim</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Let's collaborate!" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll reply soon.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>AR<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">
+        Designed &amp; built by <span class="gradient-text">Alex Rivera</span> · Grade 10 · 2025
+      </p>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ── Navbar scroll effect ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    /* ── Hamburger menu ── */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    /* ── Typewriter ── */
+    const roles = ['Web Developer', 'UI Designer', 'Python Coder', 'Creative Thinker'];
+    let ri = 0, ci = 0, deleting = false;
+    const tw = document.getElementById('typewriter');
+    function type() {
+      const word = roles[ri];
+      tw.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
+      if (!deleting && ci > word.length) { deleting = true; setTimeout(type, 1200); return; }
+      if (deleting && ci < 0) { deleting = false; ri = (ri + 1) % roles.length; ci = 0; }
+      setTimeout(type, deleting ? 60 : 100);
+    }
+    type();
+
+    /* ── Scroll-triggered animations ── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.project-card, .skill-card, .about-card-wrap, .about-text, .contact-info, .contact-form, .stat, .soft-pill').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+
+    /* ── Project filter ── */
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        projectCards.forEach(card => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.style.opacity = show ? '1' : '0.15';
+          card.style.transform = show ? 'scale(1)' : 'scale(0.95)';
+          card.style.pointerEvents = show ? 'all' : 'none';
+        });
+      });
+    });
+
+    /* ── Skill bar animation on scroll ── */
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.skill-fill').forEach(fill => {
+            fill.style.width = fill.style.getPropertyValue('--pct') || getComputedStyle(fill).getPropertyValue('--pct');
+            fill.classList.add('animate');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skill-category').forEach(el => skillObserver.observe(el));
+
+    /* ── Contact form ── */
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        document.getElementById('formSuccess').classList.add('show');
+        e.target.reset();
+        btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+        btn.disabled = false;
+        setTimeout(() => document.getElementById('formSuccess').classList.remove('show'), 4000);
+      }, 1500);
+    }
+
+    /* ── Active nav link on scroll ── */
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 120) current = sec.getAttribute('id');
+      });
+      document.querySelectorAll('.nav-link').forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+  </script>
+</body>
+</html>
